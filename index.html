@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team Showcase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="head">
+    <h1>Meet the Team</h1>
+    <p>The people behind the product</p>
+    <div class="filters" id="filters">
+      <button class="on" data-f="all">All</button>
+      <button data-f="design">Design</button>
+      <button data-f="engineering">Engineering</button>
+      <button data-f="product">Product</button>
+    </div>
+  </header>
+
+  <section class="grid" id="grid"></section>
+
+  <div class="modal" id="modal">
+    <div class="modal-card">
+      <h2 id="m-name"></h2>
+      <p id="m-text"></p>
+      <button class="close" id="m-close">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
